@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OFF/BEAT — Ye Karta Hai? | A C³ Investigation</title>
+<meta name="description" content="₹100 Cr raised. 13,022 applicants for 3 roles. Still no product disclosed. An independent C³ investigation into Aman Gupta's OFF/BEAT.">
+<meta property="og:title" content="OFF/BEAT — Ye Karta Hai? | A C³ Investigation">
+<meta property="og:description" content="₹100 Cr. 13,022 applicants. 3 roles. Still no product. An independent investigation by Code Capital & Coffee.">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#EC008C;
+  --bg-soft:#e50087;
+  --ink:#050505;
+  --ink-dim:#16000e;
+  --ink-faint:#5f003b;
+  --line:#050505;
+  --line-soft:rgba(5,5,5,.30);
+  --white:#fff;
+  --serif:'Fraunces',Georgia,serif;
+  --sans:'Inter',-apple-system,sans-serif;
+  --mono:'IBM Plex Mono',monospace;
+  --max:780px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--sans);
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+.wrap-wide{max-width:1040px;margin:0 auto;padding:0 28px}
+
+/* NAV */
+nav{
+  position:sticky;top:0;z-index:50;
+  background:rgba(236,0,140,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{
+  max-width:1040px;margin:0 auto;padding:16px 28px;
+  display:flex;align-items:center;justify-content:space-between;
+  font-family:var(--mono);font-size:12px;letter-spacing:.03em;
+}
+.nav-mark{font-family:var(--serif);font-size:16px;letter-spacing:.01em}
+.nav-links{display:flex;gap:22px;flex-wrap:wrap}
+.nav-links a{text-decoration:none;transition:opacity .2s}
+.nav-links a:hover{opacity:.55}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);color:var(--ink);
+  font-family:var(--mono);font-size:11px;padding:6px 10px;cursor:pointer
+}
+@media(max-width:760px){
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;gap:0;border-bottom:1px solid var(--line)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:14px 28px;border-top:1px solid var(--line)}
+  .nav-toggle{display:block}
+}
+
+/* HERO */
+.hero{padding:110px 0 90px;border-bottom:1px solid var(--line)}
+.hero-eyebrow{font-family:var(--mono);font-size:12px;color:var(--ink-dim);letter-spacing:.04em;margin-bottom:28px}
+.hero-brand{font-family:var(--serif);font-weight:300;font-size:clamp(20px,3vw,26px);margin-bottom:6px}
+.hero h1{
+  font-family:var(--sans);font-weight:800;font-size:clamp(48px,9vw,104px);
+  line-height:.92;letter-spacing:-.055em;margin:6px 0 40px
+}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:8px 28px;font-family:var(--mono);
+  font-size:15px;color:var(--ink-dim);margin-bottom:36px
+}
+.hero-stats strong{color:var(--ink);font-weight:700}
+.hero-q{
+  font-family:var(--serif);font-style:italic;font-weight:400;
+  font-size:clamp(22px,3.4vw,30px);max-width:600px;margin-bottom:44px
+}
+.cta{
+  display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);
+  font-size:13px;letter-spacing:.03em;color:var(--ink);text-decoration:none;
+  border-bottom:2px solid var(--ink);padding-bottom:4px;transition:opacity .2s
+}
+.cta:hover{opacity:.6}
+
+/* SECTIONS */
+section{padding:90px 0;border-bottom:1px solid var(--line)}
+.section-label{font-family:var(--mono);font-size:12px;letter-spacing:.04em;margin-bottom:18px}
+h2{
+  font-family:var(--serif);font-weight:500;font-size:clamp(30px,4.5vw,46px);
+  line-height:1.08;margin-bottom:28px;max-width:680px
+}
+.lead{font-size:18px;color:var(--ink-dim);max-width:600px;margin-bottom:44px}
+p{margin-bottom:16px;max-width:680px}
+.fade{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.fade.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;transition:none}}
+
+/* FACTS */
+.fact-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1px;
+  background:var(--line);border:1px solid var(--line);margin-top:8px
+}
+.fact{background:var(--bg);padding:26px 22px;position:relative}
+.fact-value{font-family:var(--serif);font-size:clamp(30px,4vw,42px);font-weight:500;line-height:1}
+.fact-value.empty{font-family:var(--sans);font-size:15px;font-weight:500}
+.fact-title{font-size:13px;margin-top:8px;color:var(--ink-dim)}
+.fact-tag{
+  position:absolute;top:14px;right:14px;font-family:var(--mono);font-size:9px;
+  letter-spacing:.05em;padding:3px 6px
+}
+.fact-tag.confirmed{border:1px solid var(--line)}
+.fact-tag.signal{border:1px dashed var(--line)}
+.fact-tag.hypothesis{border:1px dotted var(--line)}
+.fact-source{font-family:var(--mono);font-size:10px;color:var(--ink-faint);margin-top:10px}
+
+/* CLASSIFICATION */
+.class-cols{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);
+  border:1px solid var(--line);margin-top:8px
+}
+@media(max-width:720px){.class-cols{grid-template-columns:1fr}}
+.class-col{background:var(--bg);padding:26px 22px}
+.class-head{font-family:var(--mono);font-size:12px;letter-spacing:.04em;padding-bottom:14px;margin-bottom:16px}
+.class-col.confirmed .class-head{border-bottom:1px solid var(--line)}
+.class-col.signal .class-head{border-bottom:1px dashed var(--line)}
+.class-col.hypothesis .class-head{border-bottom:1px dotted var(--line)}
+.class-col ul{list-style:none}
+.class-col li{font-size:14.5px;color:var(--ink-dim);padding:10px 0;border-top:1px solid var(--line-soft)}
+.class-col li:first-child{border-top:none}
+
+/* TIMELINE */
+.tl{margin-top:20px;max-width:680px}
+.tl-item{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:18px 0;border-top:1px solid var(--line)}
+.tl-item:first-child{border-top:1px solid var(--line)}
+.tl-date{font-family:var(--mono);font-size:12px;color:var(--ink-faint);padding-top:3px}
+.tl-label{font-family:var(--serif);font-size:19px;margin-bottom:4px}
+.tl-desc{font-size:14px;color:var(--ink-dim)}
+
+/* FUNNEL */
+.funnel{text-align:left;padding:60px 0}
+.funnel-num{font-family:var(--sans);font-weight:800;font-size:clamp(70px,15vw,180px);line-height:.9;letter-spacing:-.06em}
+.funnel-arrow{font-family:var(--mono);color:var(--ink-faint);font-size:14px;margin:10px 0}
+.funnel-sub{font-family:var(--mono);font-size:16px;color:var(--ink-dim);margin-top:10px}
+.funnel-mech{margin-top:50px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;max-width:900px}
+.funnel-mech div{border-top:1px solid var(--line);padding-top:12px;font-size:14px;color:var(--ink-dim)}
+.funnel-mech b{display:block;color:var(--ink);font-family:var(--serif);font-size:16px;margin-bottom:6px;font-weight:500}
+
+/* LOOP */
+.loop{margin-top:20px;max-width:700px}
+.loop-node{border-top:1px solid var(--line);cursor:pointer}
+.loop-node:last-child{border-bottom:1px solid var(--line)}
+.loop-node-head{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.loop-node-head span:first-child{font-family:var(--serif);font-size:22px}
+.loop-node-plus{font-family:var(--mono);font-size:18px;transition:transform .25s}
+.loop-node.open .loop-node-plus{transform:rotate(45deg)}
+.loop-node-body{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.loop-node.open .loop-node-body{max-height:220px}
+.loop-node-body-inner{padding:0 0 22px;font-size:14.5px;color:var(--ink-dim);max-width:600px}
+.loop-node-body-inner .tag{font-family:var(--mono);font-size:10px;color:var(--ink-faint);display:inline-block;margin-top:8px;border:1px solid var(--line);padding:2px 6px}
+
+/* CARDS */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:8px}
+.rcard{background:var(--bg);padding:24px 22px;cursor:pointer}
+.rcard h3{font-family:var(--serif);font-weight:500;font-size:19px;margin-bottom:10px}
+.rcard-meta{font-family:var(--mono);font-size:10px;color:var(--ink-faint);display:flex;gap:14px;margin-bottom:12px}
+.rcard p{font-size:13.5px;color:var(--ink-dim);margin:0;max-width:none}
+.rcard-detail{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.rcard.open .rcard-detail{max-height:200px;margin-top:12px}
+.rcard-detail p{margin-bottom:8px}
+.scard{background:var(--bg);padding:26px 22px}
+.scard-rank{font-family:var(--mono);font-size:11px;color:var(--ink-faint)}
+.scard h3{font-family:var(--serif);font-size:21px;font-weight:500;margin:6px 0 12px}
+.scard dl{font-size:13px;color:var(--ink-dim)}
+.scard dt{font-family:var(--mono);font-size:10px;color:var(--ink-faint);margin-top:10px}
+.scard dd{margin:2px 0 0}
+
+/* SHELF */
+.shelf{padding:110px 0;text-align:left}
+.shelf h2{font-size:clamp(40px,7vw,72px);line-height:1.02}
+.shelf-tag{font-family:var(--mono);font-size:12px;color:var(--ink-faint);margin-top:26px}
+svg.curve{margin-top:40px;max-width:520px;width:100%}
+
+/* FLOW */
+.flow{margin-top:30px;display:flex;flex-direction:column;gap:0;max-width:420px}
+.flow-step{
+  padding:14px 0;border-top:1px solid var(--line);font-family:var(--mono);
+  font-size:13px;color:var(--ink-dim);display:flex;align-items:center;gap:14px
+}
+.flow-step:last-child{border-bottom:1px solid var(--line)}
+.flow-step .n{color:var(--ink-faint);width:20px}
+
+/* FINAL */
+.final{padding:130px 0;text-align:left;border-bottom:none}
+.final h2{font-family:var(--sans);font-weight:800;font-size:clamp(44px,8vw,92px);line-height:.92;letter-spacing:-.055em}
+.final .lead{margin-top:24px;font-family:var(--serif);font-style:italic;font-size:22px;color:var(--ink)}
+.final-ctas{display:flex;flex-wrap:wrap;gap:28px;margin-top:44px}
+footer{padding:40px 0 60px}
+footer p{font-family:var(--mono);font-size:11.5px;color:var(--ink-faint);max-width:520px;margin:0}
+
+/* MOBILE */
+@media(max-width:600px){
+  .wrap,.wrap-wide{padding-left:20px;padding-right:20px}
+  .hero{padding:80px 0 65px}
+  section{padding:70px 0}
+  .nav-inner{padding-left:20px;padding-right:20px}
+  .hero-stats{gap:8px 18px;font-size:13px}
+  .tl-item{grid-template-columns:82px 1fr;gap:12px}
+  .funnel-mech{grid-template-columns:1fr}
+}
+
+/* SELECTION */
+::selection{background:var(--ink);color:var(--bg)}
+</style>
+</head>
+
+<body>
+<nav>
+  <div class="nav-inner">
+    <span class="nav-mark">OFF/BEAT — Ye Karta Hai?</span>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">MENU</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#know">The Company</a>
+      <a href="#bet">The ₹100Cr Bet</a>
+      <a href="#funnel">13,022</a>
+      <a href="#attention">Attention Machine</a>
+      <a href="#risks">Risks</a>
+      <a href="#take">Our Take</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-brand">OFF/BEAT</div>
+    <h1>YE KARTA<br>HAI?</h1>
+    <div class="hero-stats">
+      <span><strong>₹100 Cr</strong> raised</span>
+      <span><strong>13,022</strong> applicants</span>
+      <span><strong>3</strong> internship positions</span>
+    </div>
+    <p class="hero-q">"What exactly are they building?"</p>
+    <a class="cta" href="#know">Start investigation ↓</a>
+    <div class="hero-eyebrow" style="margin-top:60px;margin-bottom:0">A C³ investigation · September 2026 · Independent research, not affiliated with OFF/BEAT</div>
+  </div>
+</header>
+
+<section id="know">
+  <div class="wrap-wide">
+    <div class="section-label fade">01 / WHAT WE KNOW</div>
+    <h2 class="fade">The verified fact sheet.</h2>
+    <p class="lead fade">Every number below is sourced and dated. Where the public record is silent, it says so — not a guess.</p>
+    <div class="fact-grid fade" id="factGrid"></div>
+  </div>
+</section>
+
+<section id="dontknow">
+  <div class="wrap-wide">
+    <div class="section-label fade">02 / WHAT WE DON'T KNOW</div>
+    <h2 class="fade">The strangest part? We still don't know exactly what OFF/BEAT is selling.</h2>
+    <div class="class-cols fade" id="classCols"></div>
+  </div>
+</section>
+
+<section id="bet">
+  <div class="wrap">
+    <div class="section-label fade">03 / THE ₹100 CRORE BET</div>
+    <h2 class="fade">A recognizable founder, a recognizable investor, and no disclosed product.</h2>
+    <p class="fade">Bessemer's stated rationale is about backing Aman Gupta's ability to read where Indian consumer behaviour is heading — not a statement about OFF/BEAT's specific product. Anything beyond that quoted rationale is our inference, kept separate below.</p>
+    <div class="tl fade" id="timeline"></div>
+  </div>
+</section>
+
+<section id="funnel">
+  <div class="wrap">
+    <div class="section-label fade">04 / 13,022 → 3</div>
+    <div class="funnel fade">
+      <div class="funnel-num" id="funnelNum">13,022</div>
+      <div class="funnel-arrow">↓ 3 openings</div>
+      <div class="funnel-sub">Reported selection rate: ~0.023% — a derived figure, not an independently sourced one.</div>
+      <div class="funnel-mech">
+        <div><b>Legibility</b>No context about the product needed to feel the scarcity.</div>
+        <div><b>Status</b>Proximity to a well-known founder becomes the reward itself.</div>
+        <div><b>Shareability</b>A single striking ratio needs no caption to travel.</div>
+        <div><b>Self-amplification</b>Every rejected applicant who posts about applying is free distribution.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="attention">
+  <div class="wrap">
+    <div class="section-label fade">05 / THE ATTENTION MACHINE</div>
+    <h2 class="fade">One idea, five distribution surfaces — with zero lines about the product.</h2>
+    <p class="fade">Click a stage for the evidence behind it.</p>
+    <div class="loop fade" id="loopList"></div>
+  </div>
+</section>
+
+<section id="shelf">
+  <div class="wrap shelf">
+    <div class="section-label fade">06 / MYSTERY HAS A SHELF LIFE</div>
+    <h2 class="fade">Mystery is not infinite.</h2>
+    <p class="fade" style="max-width:560px">Curiosity is valuable early. Held too long, it starts to imply either nothing is there yet, or the eventual reveal has to justify months of attention it hasn't earned. This is C³ strategic analysis — a hypothesis, not a law.</p>
+    <svg class="curve fade" viewBox="0 0 500 200" fill="none" aria-label="Conceptual attention curve">
+      <line x1="0" y1="190" x2="500" y2="190" stroke="rgba(5,5,5,.30)"/>
+      <line x1="10" y1="0" x2="10" y2="190" stroke="rgba(5,5,5,.30)"/>
+      <path d="M10,150 C120,20 260,10 340,60 C400,100 460,150 495,185" stroke="#050505" stroke-width="2"/>
+      <text x="14" y="20" fill="#5f003b" font-family="IBM Plex Mono" font-size="11">attention</text>
+      <text x="420" y="190" fill="#5f003b" font-family="IBM Plex Mono" font-size="11">time</text>
+      <circle cx="340" cy="60" r="4" fill="#050505"/>
+      <text x="350" y="55" fill="#050505" font-family="IBM Plex Mono" font-size="10">expectation debt peaks</text>
+    </svg>
+  </div>
+</section>
+
+<section id="risks">
+  <div class="wrap-wide">
+    <div class="section-label fade">07 / RISKS</div>
+    <h2 class="fade">Labeled as strategic hypotheses — not accusations.</h2>
+    <div class="card-grid fade" id="riskGrid"></div>
+  </div>
+</section>
+
+<section id="take">
+  <div class="wrap">
+    <div class="section-label fade">08 / OUR TAKE</div>
+    <h2 class="fade">Don't build another mystery campaign. Build a participation machine.</h2>
+    <p class="fade">Participant-generated work carries the participant's own network with it — every submission is a new distribution node, not just another impression on OFF/BEAT's own account.</p>
+    <div class="flow fade">
+      <div class="flow-step"><span class="n">1</span>13,000+ curious people</div>
+      <div class="flow-step"><span class="n">2</span>Public brief</div>
+      <div class="flow-step"><span class="n">3</span>People build</div>
+      <div class="flow-step"><span class="n">4</span>People share their work</div>
+      <div class="flow-step"><span class="n">5</span>Network discovers OFF/BEAT</div>
+      <div class="flow-step"><span class="n">6</span>Product signal</div>
+      <div class="flow-step"><span class="n">7</span>Early community → early users</div>
+    </div>
+  </div>
+</section>
+
+<section id="strategies">
+  <div class="wrap-wide">
+    <div class="section-label fade">09 / WHAT WE'D TEST</div>
+    <h2 class="fade">Five strategies, ranked.</h2>
+    <div class="card-grid fade" id="stratGrid"></div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>OFF/BEAT<br>KARTA KYA HAI?</h2>
+    <p class="lead">We don't know yet.</p>
+    <p class="lead">But we know what it's making people do.</p>
+    <div class="final-ctas">
+      <a class="cta" href="#know">Read the full C³ breakdown →</a>
+      <a class="cta" href="https://codecapitalcoffee.com" target="_blank" rel="noopener">Follow the investigation →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Independent research by Code Capital &amp; Coffee (C³). Not affiliated with or endorsed by OFF/BEAT. Every claim above is sourced and dated; where the public record is silent, this site says so rather than filling the gap.</p>
+  </div>
+</footer>
+
+<script>
+const FACTS=[
+ {title:"Seed funding",value:"₹100 Cr",tag:"confirmed",source:"YourStory · Apr 7, 2026"},
+ {title:"Internship applicants",value:"13,022",tag:"confirmed",source:"Startuppedia (reported)"},
+ {title:"Internship openings",value:"3",tag:"confirmed",source:"Startuppedia · Apr 28, 2026"},
+ {title:"Reported selection rate",value:"~0.023%",tag:"hypothesis",source:"C³ calculation, derived"},
+ {title:"Avg. employee age (excl. founder)",value:"24",tag:"confirmed",source:"People Matters · Aug 7, 2026"},
+ {title:"Valuation",value:null,tag:"confirmed",source:"Not publicly disclosed"},
+ {title:"Product / category",value:null,tag:"hypothesis",source:"Not publicly disclosed"},
+ {title:"Team beyond founder",value:null,tag:"confirmed",source:"Not publicly disclosed"}
+];
+
+const CLASS={
+ confirmed:[
+  "OFF/BEAT exists, founded by Aman Gupta.",
+  "₹100 crore seed round led by Bessemer Venture Partners (Apr 7, 2026).",
+  "Gupta is deliberately building around ‘failed founders’ and young talent — stated on record at TechHR India 2026.",
+  "A public internship campaign ran with 3 open roles.",
+  "Gupta ties the venture to ‘AI,’ ‘technology,’ and ‘content’ as stated intent — not a confirmed product."
+ ],
+ signal:[
+  "Press independently uses ‘creator economy’ / ‘content platform’ language — media consensus, not company confirmation.",
+  "Inc42 reported OFF/BEAT ‘would likely operate as a venture studio platform’ — single-outlet signal.",
+  "Bessemer's cited comparables (Anthropic, Shopify, Canva, LinkedIn) signal their thesis — not a stated reason for this investment.",
+  "The billboard + hiring-as-spectacle pattern signals a deliberate attention strategy."
+ ],
+ hypothesis:[
+  "That OFF/BEAT's near-term product is the hiring/studio mechanism itself.",
+  "That the ‘failed founders’ campaign is brand differentiation and talent acquisition at once.",
+  "That 13,022 has become a reusable distribution asset independent of what ships."
+ ]
+};
+
+const TIMELINE=[
+ {date:"2025-09",label:"Gupta steps down as boAt CMO",desc:"Moves to non-executive director ~29 days before boAt's IPO filing."},
+ {date:"2026-03-03",label:"OFF/BEAT announced",desc:"“Aman 2.0 begins soon” — posted on X, no business details."},
+ {date:"2026-04-07",label:"₹100 Cr seed round confirmed",desc:"Led by Bessemer Venture Partners; no valuation disclosed."},
+ {date:"2026-04-28",label:"Internship hiring opens",desc:"3 roles, Gurgaon-based, 3–6 months with stated path to full-time."},
+ {date:"2026-07-11",label:"‘Failed founders’ billboard — The Camellias",desc:"Invites founders of failed ventures to build with OFF/BEAT."},
+ {date:"2026-07",label:"Second billboard — Antilia, Mumbai",desc:"Same concept, new landmark."},
+ {date:"2026-08-07",label:"TechHR India 2026 fireside chat",desc:"Hiring philosophy stated on record; avg. team age 24 excl. founder."},
+ {date:"—",label:"Product reveal",desc:"Not publicly disclosed as of September 2026."}
+];
+
+const LOOP=[
+ {stage:"Mystery",detail:"No product disclosed since the March 2026 announcement.",tag:"confirmed"},
+ {stage:"Curiosity",detail:"“What do they actually do?” recurs across press headlines.",tag:"signal"},
+ {stage:"Speculation",detail:"Press guesses ‘content platform’ / ‘venture studio’ — neither confirmed.",tag:"signal"},
+ {stage:"Action",detail:"13,022 people apply to 3 roles.",tag:"confirmed"},
+ {stage:"Participation",detail:"Billboard stunts invite public reaction beyond internal hiring.",tag:"signal"},
+ {stage:"User-generated content",detail:"Applicants and commenters post about the odds and ‘founder access.’",tag:"signal"},
+ {stage:"Social distribution",detail:"Independent outlets picked up the stunts and numbers.",tag:"signal"},
+ {stage:"More curiosity",detail:"Product still undisclosed — the loop resets.",tag:"hypothesis"}
+];
+
+const RISKS=[
+ {title:"Expectation gap",prob:"Med-High",impact:"High",desc:"Mystery inflates imagined scope beyond any real product.",mit:"Reveal incrementally rather than all at once."},
+ {title:"Founder dependency",prob:"High",impact:"High",desc:"Nearly all confirmed distribution runs through Gupta's own voice.",mit:"Build a second, company-owned content engine now."},
+ {title:"Attention ≠ demand",prob:"High",impact:"Medium",desc:"13,022 applicants prove labor-market interest, not customer interest.",mit:"Run a real demand test."},
+ {title:"Talent signal → noise",prob:"Medium",impact:"Medium",desc:"Repeating the same stunt format may stop generating novelty.",mit:"Vary the mechanism, not just the location."},
+ {title:"Category ambiguity",prob:"High",impact:"High",desc:"No confirmed product as of September 2026.",mit:"Any concrete reveal reduces this immediately."},
+ {title:"Community fatigue",prob:"Medium",impact:"Medium",desc:"Repeated mystery-without-payoff content.",mit:"Convert audience to contributors."}
+];
+
+const STRATS=[
+ {rank:1,title:"Public Briefs",why:"Converts curiosity into visible, self-distributing work.",risk:"Low-quality entries if the brief is vague.",when:"Now."},
+ {rank:2,title:"Rejection Files",why:"Converts a one-time applicant spike into an ongoing relationship.",risk:"Feels like a consolation prize if mishandled.",when:"Right after any hiring wave."},
+ {rank:3,title:"Build With Us",why:"Makes the audience feel co-ownership before any purchase exists.",risk:"Slower, less viral than a single stunt.",when:"Once a product direction is loosely set."},
+ {rank:4,title:"AI Proof-of-Work",why:"Extends the hiring-as-spectacle mechanic into an always-on format.",risk:"Needs real design work to avoid feeling gimmicky.",when:"Now, while the hiring bar is the strongest asset."},
+ {rank:5,title:"Anti-Launch",why:"‘We don't know what they're building’ becomes ‘we're watching them build it.’",risk:"Requires actual product readiness.",when:"Once there's something real to show."}
+];
+
+function tagHtml(v){return `<span class="fact-tag ${v}">${v}</span>`}
+
+document.getElementById("factGrid").innerHTML=FACTS.map(f=>`
+<div class="fact">
+ ${tagHtml(f.tag)}
+ <div class="fact-value ${f.value?"":"empty"}">${f.value??"Not disclosed"}</div>
+ <div class="fact-title">${f.title}</div>
+ <div class="fact-source">${f.source}</div>
+</div>`).join("");
+
+document.getElementById("classCols").innerHTML=["confirmed","signal","hypothesis"].map(k=>`
+<div class="class-col ${k}">
+ <div class="class-head">${k.toUpperCase()}</div>
+ <ul>${CLASS[k].map(i=>`<li>${i}</li>`).join("")}</ul>
+</div>`).join("");
+
+document.getElementById("timeline").innerHTML=TIMELINE.map(t=>`
+<div class="tl-item">
+ <div class="tl-date">${t.date}</div>
+ <div><div class="tl-label">${t.label}</div><div class="tl-desc">${t.desc}</div></div>
+</div>`).join("");
+
+document.getElementById("loopList").innerHTML=LOOP.map((n,i)=>`
+<div class="loop-node" data-i="${i}">
+ <div class="loop-node-head"><span>${n.stage}</span><span class="loop-node-plus">+</span></div>
+ <div class="loop-node-body"><div class="loop-node-body-inner">${n.detail}<span class="tag">${n.tag}</span></div></div>
+</div>`).join("");
+
+document.querySelectorAll(".loop-node").forEach(el=>{
+ el.querySelector(".loop-node-head").addEventListener("click",()=>el.classList.toggle("open"));
+});
+
+document.getElementById("riskGrid").innerHTML=RISKS.map(r=>`
+<div class="rcard">
+ <h3>${r.title}</h3>
+ <div class="rcard-meta"><span>PROB: ${r.prob}</span><span>IMPACT: ${r.impact}</span></div>
+ <p>${r.desc}</p>
+ <div class="rcard-detail">
+  <p><strong style="font-family:var(--mono);font-size:11px">MITIGATION</strong></p>
+  <p>${r.mit}</p>
+ </div>
+</div>`).join("");
+
+document.querySelectorAll(".rcard").forEach(el=>{
+ el.addEventListener("click",()=>el.classList.toggle("open"));
+});
+
+document.getElementById("stratGrid").innerHTML=STRATS.map(s=>`
+<div class="scard">
+ <div class="scard-rank">RANK ${s.rank}</div>
+ <h3>${s.title}</h3>
+ <dl>
+  <dt>WHY IT WORKS</dt><dd>${s.why}</dd>
+  <dt>RISK</dt><dd>${s.risk}</dd>
+  <dt>WHEN</dt><dd>${s.when}</dd>
+ </dl>
+</div>`).join("");
+
+document.getElementById("navToggle").addEventListener("click",()=>{
+ document.getElementById("navLinks").classList.toggle("open");
+});
+
+const reduceMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if(!reduceMotion&&"IntersectionObserver" in window){
+ const io=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+   if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}
+  });
+ },{threshold:.15});
+ document.querySelectorAll(".fade").forEach(el=>io.observe(el));
+}else{
+ document.querySelectorAll(".fade").forEach(el=>el.classList.add("in"));
+}
+
+/* 13,022 → 3 animation */
+(function(){
+ const el=document.getElementById("funnelNum");
+ if(reduceMotion){el.textContent="3";return}
+ let shown=false;
+ const io=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+   if(e.isIntersecting&&!shown){
+    shown=true;
+    const start=13022,end=3,duration=1400,startTime=performance.now();
+    function step(now){
+     const p=Math.min(1,(now-startTime)/duration);
+     const eased=1-Math.pow(1-p,3);
+     const val=Math.round(start-(start-end)*eased);
+     el.textContent=val.toLocaleString("en-IN");
+     if(p<1)requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+    io.unobserve(e.target);
+   }
+  });
+ },{threshold:.4});
+ io.observe(el);
+})();
+</script>
+</body>
+</html>
